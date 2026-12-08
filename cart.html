@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="this is an ecommerce project for making sumon express"> 
+    <title>Ecommerce Project</title>
+    <!-- font awesome cdn starts here -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font awesome cdn ends here -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- navbar stars here -->
+     <i class="fa-solid fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+        <ul class="nav-upper flex-space-around">
+            <li class="nav__list">
+                <a href="index.html"
+                class="nav__link">Home</a>              
+            </li>
+            <li class="nav__list">
+                <a href="register.html"
+                class="nav__link">Register</a>              
+            </li>
+            <li class="nav__list">
+                <a href="login.html"
+                class="nav__link">Login</a>              
+            </li>
+            <li class="nav__list">
+                <a href="index.html"
+                class="nav__link">Logout</a>              
+            </li>
+            <li class="nav__list">
+                <a href="contact.html"
+                class="nav__link">Contact</a>           
+            </li>
+            <li class="nav__list">
+                <a href="profile.html">
+                    <img class="profile-icon" src="imges/IMG_0058.JPG" alt="profile icon ">
+                </a>                            
+            </li>         
+        </ul>
+        <!-- nav lower starts here -->
+        <ul class="nav-lower flex-space-around">
+            <li class="nav__list">
+                <a  href="index.html" 
+                class="nav__brand nav__link">Sumon Express</a>
+            </li>
+            <li class="nav__list">
+                <a  href="index.html" 
+                class="nav__brand nav__link">
+                <span><i class="fa-solid fa-cart-shopping"></i></span>
+                Cart 2 Products - &124.40
+                </a>
+            </li>
+        </ul>
+        <!-- nav lower ends here -->
+    </nav>
+    <!-- navbar ends here -->
+    <main>
+        <div class="flex-center payment">
+            <div class="cart__payment">
+                <div class="card shopping-payment">
+                    <h2>Payment Summary</h2>
+                    <div class="payment__1one">
+                        <div class="payment__tow">
+                            <p>Subtotal:</p>  
+                            <p>Shipping cost:</p>    
+                            <p>Total cost:</p>
+                        </div>
+                        <div class="payments">
+                            <p>$341.88</p>
+                            <p>$2.60</p>
+                            <p>$345.38</p>                       
+                        </div>
+                    </div>
+                    <button class="btn payment__card" type="button">PAY NOW</button>  
+                </div>
+
+                <div class="card payment-summary">
+                    <h2>Payment Methods</h2>
+                    <div class="icon-card">
+                        <ul>
+                            <li>
+                                <a class="card-icons" href="cart icon"><i class="fa-brands fa-cc-visa fa-3x"></i></a>    
+                                <a class="card-icons" href="cart icon"><i class="fa-brands fa-cc-apple-pay fa-3x"></i></a>
+                                <a class="card-icons" href="cart icon"><i class="fa-brands fa-paypal fa-3x"></i></a>      
+                                <a class="card-icons" href="cart icon"><i class="fa-brands fa-amazon-pay fa-3x"></i></a>           
+                                <a class="card-icons" href="cart icon"><i class="fa-brands fa-cc-mastercard fa-3x"></i></a>        
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- footer starts here -->
+        <footer class="footer flex-space-around">
+            <div class="flex-space-around">
+                <label for="subscribe">Subscribe to Newsletter:</label>
+                <input type="email" id="subscribe" name="subscribe" placeholder="Your Email Address" class="footer__input" >
+                <button class="btn btn-subscribe">Subscribe</button>
+            </div>
+            <div>
+                <p>&copy; Copyright 2026 Sumon Express All rights rserved</p>
+            </div>
+        </footer>
+    <!-- footer ends here -->
+
+    <script src="./script/index.js"></script>
+</body>
+</html>

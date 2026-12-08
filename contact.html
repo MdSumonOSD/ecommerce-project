@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="this is an ecommerce project for making sumon express"> 
+    <title>Ecommerce Project</title>
+    <!-- font awesome cdn starts here -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font awesome cdn ends here -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- navbar stars here -->
+     <i class="fa-solid fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+        <ul class="nav-upper flex-space-around">
+            <li class="nav__list">
+                <a href="index.html"
+                class="nav__link">Home</a>              
+            </li>
+            <li class="nav__list">
+                <a href="register.html"
+                class="nav__link">Register</a>              
+            </li>
+            <li class="nav__list">
+                <a href="login.html"
+                class="nav__link">Login</a>              
+            </li>
+            <li class="nav__list">
+                <a href="index.html"
+                class="nav__link">Logout</a>              
+            </li>
+            <li class="nav__list">
+                <a href="contact.html"
+                class="nav__link">Contact</a>           
+            </li>
+            <li class="nav__list">
+                <a href="profile.html">
+                    <img class="profile-icon" src="imges/IMG_0058.JPG" alt="profile icon ">
+                </a>                            
+            </li>         
+        </ul>
+        <!-- nav lower starts here -->
+        <ul class="nav-lower flex-space-around">
+            <li class="nav__list">
+                <a  href="index.html" 
+                class="nav__brand nav__link">Sumon Express</a>
+            </li>
+            <li class="nav__list">
+                <a  href="index.html" 
+                class="nav__brand nav__link">
+                <span><i class="fa-solid fa-cart-shopping"></i></span>
+                Cart 2 Products - &124.40
+                </a>
+            </li>
+        </ul>
+        <!-- nav lower ends here -->
+    </nav>
+    <!-- navbar ends here -->
+
+    <main>
+        <section class="main">
+            <h2 class="section-title flex-center">Contatc Us</h2>
+            <div class="contact__main">
+                <div class="concact__left">
+                    <form class="contact__form" action="form">
+                        <div class="form__contact">
+                            <label for="name">Name</label>
+                            <input type="name" di="name" required autocomplete="name">
+                        </div>
+                        <div class="form__contact">
+                            <label for="email">Email</label>
+                            <input type="email" di="email" required autocomplete="email">
+                        </div>
+                        <div class="form__contact">
+                            <label for="message">Message</label>
+                            <textarea name="about-us" id="about-us"></textarea>
+                        </div>
+                        <div class="form__contact">
+                            <button class="btn form__btn" type="submit">BUTTON</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="contact__right">
+                    <div class="detels">
+                        <div class="address_items">
+                            <p class="address__p">Address:</p> 
+                            <p class="address__p">paniskatu 2D 99</p>
+                            <p class="address__p">444700. Tampere, Finland<p>
+                            <p class="address__p">Call: <a href="">+773891337</a></p> 
+                        </div>   
+                        <address>                    
+                            <iframe class="address__map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d237684.58518586925!2d39.68173358232484!3d21.43625436988396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c21b4ced818775%3A0x98ab2469cf70c9ce!2sMakkah%20Saudi%20Arabia!5e0!3m2!1sen!2sbd!4v1787591638546!5m2!1sen!2sbd" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>                       
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer starts here -->
+        <footer class="footer flex-space-around">
+            <div class="flex-space-around">
+                <label for="subscribe">Subscribe to Newsletter:</label>
+                <input type="email" id="subscribe" name="subscribe" placeholder="Your Email Address" class="footer__input" >
+                <button class="btn btn-subscribe">Subscribe</button>
+            </div>
+            <div>
+                <p>&copy; Copyright 2026 Sumon Express All rights rserved</p>
+            </div>
+        </footer>
+    <!-- footer ends here -->
+
+    <script src="./script/index.js"></script>
+</body>
+</html>

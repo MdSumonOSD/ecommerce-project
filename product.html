@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="this is an ecommerce project for making sumon express"> 
+    <title>Ecommerce Project</title>
+    <!-- font awesome cdn starts here -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font awesome cdn ends here -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- navbar stars here -->
+     <i class="fa-solid fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+        <ul class="nav-upper flex-space-around">
+            <li class="nav__list">
+                <a href="index.html"
+                class="nav__link">Home</a>              
+            </li>
+            <li class="nav__list">
+                <a href="register.html"
+                class="nav__link">Register</a>              
+            </li>
+            <li class="nav__list">
+                <a href="login.html"
+                class="nav__link">Login</a>              
+            </li>
+            <li class="nav__list">
+                <a href="index.html"
+                class="nav__link">Logout</a>              
+            </li>
+            <li class="nav__list">
+                <a href="contact.html"
+                class="nav__link">Contact</a>           
+            </li>
+            <li class="nav__list">
+                <a href="profile.html">
+                    <img class="profile-icon" src="imges/IMG_0058.JPG" alt="profile icon ">
+                </a>                            
+            </li>         
+        </ul>
+        <!-- nav lower starts here -->
+        <ul class="nav-lower flex-space-around">
+            <li class="nav__list">
+                <a  href="index.html" 
+                class="nav__brand nav__link">Sumon Express</a>
+            </li>
+            <li class="nav__list">
+                <a  href="index.html" 
+                class="nav__brand nav__link">
+                <span><i class="fa-solid fa-cart-shopping"></i></span>
+                Cart 2 Products - &124.40
+                </a>
+            </li>
+        </ul>
+        <!-- nav lower ends here -->
+    </nav>
+    <!-- navbar ends here -->
+
+    <main class="padi main">
+        <section class="card cards">
+            <div class="card__img">
+                <img class="change_image cards__img" src="imges/product11.jpg" alt="product21">
+            </div>
+            <div class="card__title">
+                <h3>Power camera</h3>
+                <br>
+                <span class="dot green"></span>
+                <span class="dot black"></span>
+                <span class="dot red"></span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur vitae vero sunt id odio aliquid dolorum porro aut, quasi perferendis vel tempora dignissimos quaerat deserunt doloremque reiciendis odit beatae voluptatum.</p>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis, adipisci?</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur vitae vero sunt id odio aliquid dolorum porro aut, quasi perferendis vel tempora dignissimos quaerat deserunt doloremque reiciendis odit beatae voluptatum.</p>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis, adipisci?</p>
+                <br>
+                <h4>$15000.12</h4>
+                <br>
+                <p>Rating: 4.5/5</p>
+                <button class="btn card__button">Add to csrt</button>
+                <button class="btn card__button">back to shopping</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer starts here -->
+        <footer class="footer flex-space-around">
+            <div class="flex-space-around">
+                <label for="subscribe">Subscribe to Newsletter:</label>
+                <input type="email" id="subscribe" name="subscribe" placeholder="Your Email Address" class="footer__input" >
+                <button class="btn btn-subscribe">Subscribe</button>
+            </div>
+            <div>
+                <p>&copy; Copyright 2026 Sumon Express All rights rserved</p>
+            </div>
+        </footer>
+    <!-- footer ends here -->
+
+    <script src="./script/index.js"></script>
+</body>
+</html>
